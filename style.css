@@ -53,7 +53,7 @@ h2 { font-size: 1.7rem; line-height: 1.25; letter-spacing: -.02em; margin-bottom
 .lead { font-size: clamp(1.25rem, 3.4vw, 1.6rem); line-height: 1.45; max-width: 34em; text-wrap: pretty; }
 .card { background: var(--card); border-radius: 22px; box-shadow: 0 4px 0 var(--edge); padding: 8px 24px; }
 
-.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.shots { display: grid; grid-template-columns: repeat(3, minmax(0, 280px)); justify-content: space-between; gap: 28px; }
 .shots img { display: block; width: 100%; height: auto; border: 7px solid var(--bezel); border-radius: 34px; background: var(--bezel); }
 .shots figcaption { margin-top: 16px; line-height: 1.45; color: var(--soft); text-wrap: pretty; }
 
